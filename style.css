@@ -47,8 +47,12 @@ svg{display:block}
 @keyframes drift1{to{transform:translate(8vw,10vh) scale(1.15)}}
 @keyframes drift2{to{transform:translate(-10vw,14vh) scale(.9)}}
 @keyframes drift3{to{transform:translate(-14vw,-12vh) scale(1.2)}}
-.sun{position:absolute;top:-18vw;right:-14vw;width:52vw;height:52vw;border-radius:50%;background:radial-gradient(circle,rgba(255,244,214,.75) 0%,rgba(253,186,116,.45) 18%,rgba(251,146,60,.22) 36%,rgba(234,88,12,.06) 56%,transparent 70%);filter:blur(8px);mix-blend-mode:screen;animation:sunpulse 9s ease-in-out infinite alternate}
-@keyframes sunpulse{to{transform:scale(1.08);opacity:.85}}
+.sun{position:absolute;top:-30vw;right:-26vw;width:78vw;height:78vw;border-radius:50%;mix-blend-mode:screen;background:radial-gradient(circle,rgba(255,252,235,.95) 0%,rgba(255,236,170,.85) 7%,rgba(253,186,116,.55) 14%,rgba(251,146,60,.28) 26%,rgba(234,88,12,.10) 42%,transparent 62%);filter:blur(4px);animation:sunpulse 7s ease-in-out infinite alternate}
+.sun::before{content:"";position:absolute;inset:18%;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,220,150,.16) 0 4deg,transparent 4deg 14deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 30%,transparent 70%);mask:radial-gradient(circle,transparent 18%,#000 30%,transparent 70%);animation:orbit-plain 90s linear infinite}
+.sun::after{content:"";position:absolute;inset:34%;border-radius:50%;box-shadow:0 0 120px 40px rgba(255,200,120,.35),0 0 260px 90px rgba(251,146,60,.18);animation:flare 4.5s ease-in-out infinite alternate}
+@keyframes orbit-plain{to{transform:rotate(360deg)}}
+@keyframes flare{to{box-shadow:0 0 160px 60px rgba(255,210,130,.45),0 0 320px 120px rgba(251,146,60,.24)}}
+@keyframes sunpulse{to{transform:scale(1.06) rotate(4deg);opacity:.9}}
 .gridlines{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%)}
 .grain{position:absolute;inset:-50%;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .glow-cursor{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(56,189,248,.16),transparent 65%);opacity:0;transition:opacity .4s;will-change:transform}
@@ -158,9 +162,9 @@ h1{font:700 clamp(2rem,4.6vw,4.3rem)/1.05 var(--display);letter-spacing:-.035em;
 .horizon{position:absolute;left:50%;top:calc(100% - 7.5rem);width:200vw;height:120vw;transform:translateX(-50%);border-radius:50%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 50% 12% at 50% 0%,rgba(56,189,248,.25),transparent 70%),radial-gradient(ellipse at 50% 0%,#0A2552 0%,#04112B 18%,#030A1C 40%);box-shadow:0 -1px 0 rgba(186,230,253,.55),0 -18px 60px -10px rgba(56,189,248,.55),0 -60px 160px -20px rgba(37,99,235,.45)}
 .orb-wrap{width:120px;height:120px}
 .orbit{position:absolute;left:50%;top:50%;border-radius:50%;border:1px dashed rgba(186,230,253,.22);transform:translate(-50%,-50%);pointer-events:none;animation:orbit linear infinite}
-.o1{width:176px;height:176px;animation-duration:14s}
-.o2{width:236px;height:236px;animation-duration:24s;animation-direction:reverse;border-color:rgba(253,230,138,.16)}
-.o3{width:300px;height:300px;animation-duration:38s}
+.o1{width:176px;height:176px;animation-duration:48s}
+.o2{width:236px;height:236px;animation-duration:80s;animation-direction:reverse;border-color:rgba(253,230,138,.16)}
+.o3{width:300px;height:300px;animation-duration:130s}
 .planet{position:absolute;top:50%;left:-6px;width:12px;height:12px;margin-top:-6px;border-radius:50%}
 .p-earth{background:radial-gradient(circle at 35% 30%,#BAE6FD,#2563EB 60%,#1E3A8A);box-shadow:0 0 12px rgba(56,189,248,.8)}
 .p-mars{width:9px;height:9px;margin-top:-4.5px;left:auto;right:-4.5px;background:radial-gradient(circle at 35% 30%,#FDBA74,#EA580C 65%);box-shadow:0 0 10px rgba(251,146,60,.8)}
