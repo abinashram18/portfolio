@@ -3,255 +3,434 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abinash Ramachandran | SDET, test frameworks and quality tooling</title>
+<title>Abinash Ramachandran | SDET 2 at Cashfree Payments</title>
 <meta name="description" content="Abinash Ramachandran is an SDET 2 at Cashfree Payments. Five years building test frameworks, in-house tooling and quality systems, from enterprise banking to payments.">
-<meta name="theme-color" content="#F2F4F7">
+<meta name="theme-color" content="#060816">
+<meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Abinash Ramachandran | SDET">
 <meta property="og:description" content="Test frameworks, in-house tooling and quality systems. Five years in enterprise banking, now in payments.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1B2D'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%2334C98B' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238B5CF6'/%3E%3Cstop offset='1' stop-color='%2322D3EE'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M9 17l4.5 4.5L23 11' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-<a class="skip" href="#now">Skip to content</a>
+<a class="skip" href="#impact">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
 
-<header class="top">
-  <div class="wrap top-inner">
-    <a class="brand" href="#hero" aria-label="Abinash Ramachandran, home">Abinash Ramachandran</a>
+<div class="sky" aria-hidden="true">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+  <div class="gridlines"></div>
+  <div class="grain"></div>
+</div>
+<div class="glow-cursor" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-pill glass">
+    <a class="brand" href="#hero" aria-label="Abinash Ramachandran, back to top">
+      <span class="logo">AR</span><span class="brand-name">Abinash</span>
+    </a>
     <nav aria-label="Main">
-      <a href="#now">Now</a>
-      <a href="#career">Career</a>
-      <a href="#tools">Tools</a>
-      <a href="#skills">Skills</a>
-      <a class="nav-cta" href="#contact">Contact</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#now">Now</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li class="only-menu"><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
+    <a class="btn btn-grad nav-cta" href="#contact">Let's talk</a>
+    <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
   </div>
 </header>
 
 <main>
-<section id="hero" class="wrap hero" aria-labelledby="h-name">
-  <div class="hero-copy">
-    <figure id="photo" class="photo" aria-label="Photo placeholder">
-      <!-- To add a photo: put the file in assets/ and add <img src="assets/photo.jpg" alt="Abinash Ramachandran"> inside this figure, replacing the span. -->
-      <span aria-hidden="true">AR</span>
-    </figure>
-    <h1 id="h-name">Abinash Ramachandran</h1>
-    <p class="lede">SDET building test frameworks, in-house tooling and quality systems. Five years in enterprise banking, now in payments at Cashfree.</p>
-    <div class="actions">
-      <a class="btn primary" href="assets/Abinash_Ramachandran_Resume.pdf" download>Download resume</a>
-      <a class="btn" href="mailto:abinashram18@gmail.com">Email me</a>
+<!-- HERO -->
+<section id="hero" class="hero" aria-labelledby="h-name">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <a class="badge glass" href="#now"><span class="pulse"></span>SDET 2 at Cashfree Payments</a>
+      <h1 id="h-name"><span class="hello">Hi, I'm</span> <span class="grad-text">Abinash Ramachandran</span></h1>
+      <p class="roles">I build <span class="role-wrap"><span id="role" class="role">test frameworks</span><span class="caret" aria-hidden="true"></span></span></p>
+      <p class="lede">SDET with five years of quality engineering in enterprise banking, now testing payments. I turn repeated manual work into frameworks, tools and agents that teams rely on.</p>
+      <div class="actions">
+        <a class="btn btn-grad" href="assets/Abinash_Ramachandran_Resume.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download resume</a>
+        <a class="btn btn-glass" href="#tools">See what I built</a>
+      </div>
+      <ul class="socials" aria-label="Profiles">
+        <li><a href="https://www.linkedin.com/in/abinash001" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5V17M8 7.2v.1M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg></a></li>
+        <li><a href="https://github.com/abinash-ramachandran" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.1-1.3-.3-2.5-1-3.5.3-1.2.3-2.4 0-3.5 0 0-1 0-3 1.5a12 12 0 0 0-8 0C6 2 5 2 5 2c-.3 1.2-.3 2.4 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.4.5-.7 1-.9 1.7-.2.6-.2 1.2-.1 1.8v4"/><path d="M9 18c-4.5 2-5-2-7-2"/></svg></a></li>
+        <li><a href="mailto:abinashram18@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a></li>
+      </ul>
     </div>
-  </div>
 
-  <div id="diff" class="diff" data-view="split" aria-label="Before and after results from my work">
-    <div class="diff-bar">
-      <span class="file">quality-systems.diff</span>
-      <button id="diff-toggle" type="button" aria-pressed="false">Unified view</button>
+    <div class="hero-visual">
+      <div class="orb-wrap">
+        <figure id="photo" class="avatar" aria-label="Photo of Abinash Ramachandran (placeholder)">
+          <!-- To add a photo: save it as assets/photo.jpg and replace the span below with
+               <img src="assets/photo.jpg" alt="Abinash Ramachandran" width="160" height="160"> -->
+          <span aria-hidden="true">AR</span>
+        </figure>
+      </div>
+
+      <div class="terminal glass" id="terminal" role="region" aria-label="Career summary written as a test run">
+        <div class="term-bar">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="term-title">career.spec</span>
+        </div>
+        <div class="term-body">
+          <p class="line cmd"><span class="t">$ ./run --suite=abinash</span></p>
+          <p class="line ok"><span class="t">✓ 5+ years in QA automation</span></p>
+          <p class="line ok"><span class="t">✓ Banking and payments domains</span></p>
+          <p class="line ok"><span class="t">✓ ZTE framework: coverage +35%</span></p>
+          <p class="line ok"><span class="t">✓ Regression time −30%</span></p>
+          <p class="line ok"><span class="t">✓ Setup time −60% with Next-Gen Docker</span></p>
+          <p class="line ok"><span class="t">✓ Manual data effort −70%</span></p>
+          <p class="line ok"><span class="t">✓ Now: SDET 2 at Cashfree Payments</span></p>
+          <p class="line sum"><span class="t">7 passed, 0 failed</span></p>
+        </div>
+      </div>
+
+      <span class="chip float f1 glass">Selenium</span>
+      <span class="chip float f2 glass">Kafka</span>
+      <span class="chip float f3 glass">Kubernetes</span>
+      <span class="chip float f4 glass">Claude</span>
+      <span class="chip float f5 glass">REST Assured</span>
     </div>
-    <div class="diff-cols" aria-hidden="true"><span>Before</span><span>After</span></div>
-    <div class="pair">
-      <p class="row removed"><b aria-label="removed">-</b>Regression runs executed largely by hand</p>
-      <p class="row added"><b aria-label="added">+</b>Regression time -30%</p>
-    </div>
-    <div class="pair">
-      <p class="row removed"><b aria-label="removed">-</b>Environment setup repeated per project</p>
-      <p class="row added"><b aria-label="added">+</b>Setup time -60% with Next-Gen Docker</p>
-    </div>
-    <div class="pair">
-      <p class="row removed"><b aria-label="removed">-</b>Test data built in Excel templates</p>
-      <p class="row added"><b aria-label="added">+</b>Manual data effort -70% with RPE Test Data Gen</p>
-    </div>
-    <div class="pair">
-      <p class="row removed"><b aria-label="removed">-</b>Separate checks for each test layer</p>
-      <p class="row added"><b aria-label="added">+</b>Automation coverage +35% with ZTE</p>
-    </div>
-    <p class="diff-foot">Results from my work at Zafin, 2025 to 2026.</p>
   </div>
+  <a class="scroll-cue" href="#impact" aria-label="Scroll to impact"><span></span></a>
 </section>
 
-<section id="now" class="wrap section now" aria-labelledby="h-now">
-  <h2 id="h-now">What I'm working on now</h2>
-  <div class="now-grid">
-    <p class="big">At Cashfree I test the payment products that merchants use to get paid: SME, offers, gateway checkout, partners, merchant onboarding, UPI on the payment gateway, subscriptions and payment services.</p>
-    <ul class="focus">
-      <li><strong>Gap analysis with agents.</strong> Finding what our tests and checks miss, before production does.</li>
-      <li><strong>DevOps.</strong> Pipelines and environments the team ships through.</li>
-      <li><strong>Incidents.</strong> Tracking production issues and working to reduce them.</li>
-      <li><strong>A knowledge agent.</strong> I'm building an agent that holds product knowledge and learns from the production issues we fix every day, so the next investigation starts with what the team already knows.</li>
+<!-- STATS -->
+<section class="wrap stats" aria-label="Highlights">
+  <div class="stat glass spot reveal"><strong data-count="5" data-suffix="+">5+</strong><span>years in QA automation</span></div>
+  <div class="stat glass spot reveal"><strong data-count="35" data-prefix="+" data-suffix="%">+35%</strong><span>automation coverage with ZTE</span></div>
+  <div class="stat glass spot reveal"><strong data-count="30" data-prefix="−" data-suffix="%">−30%</strong><span>regression time</span></div>
+  <div class="stat glass spot reveal"><strong data-count="5" data-suffix="+">5+</strong><span>project teams using my tools</span></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-label="Technologies I work with">
+  <div class="marquee-track">
+    <ul>
+      <li>Java</li><li>Selenium</li><li>Appium</li><li>Cucumber BDD</li><li>REST Assured</li><li>Kafka</li><li>Docker</li><li>Kubernetes</li><li>Argo CD</li><li>Jenkins</li><li>GitHub Actions</li><li>Azure</li><li>JMeter</li><li>K6</li><li>Grafana</li><li>PostgreSQL</li><li>Claude</li><li>Cursor</li>
+    </ul>
+    <ul aria-hidden="true">
+      <li>Java</li><li>Selenium</li><li>Appium</li><li>Cucumber BDD</li><li>REST Assured</li><li>Kafka</li><li>Docker</li><li>Kubernetes</li><li>Argo CD</li><li>Jenkins</li><li>GitHub Actions</li><li>Azure</li><li>JMeter</li><li>K6</li><li>Grafana</li><li>PostgreSQL</li><li>Claude</li><li>Cursor</li>
     </ul>
   </div>
+</div>
+
+<!-- IMPACT -->
+<section id="impact" class="wrap section" aria-labelledby="h-impact">
+  <div class="sec-head reveal">
+    <span class="tag">Impact</span>
+    <h2 id="h-impact">Before and after my tooling</h2>
+    <p>Measured results from the frameworks and tools I designed at Zafin.</p>
+  </div>
+  <div class="impact glass reveal">
+    <div class="impact-row">
+      <div class="impact-label"><h3>Regression time</h3><p>ZTE, the BDD framework I architected</p></div>
+      <div class="bars"><div class="bar before" style="--w:100%"><span>Before</span></div><div class="bar after" style="--w:70%"><span>After</span></div></div>
+      <strong class="impact-val" data-count="30" data-prefix="−" data-suffix="%">−30%</strong>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label"><h3>Environment setup</h3><p>Next-Gen Docker with config import and scheduled upgrades</p></div>
+      <div class="bars"><div class="bar before" style="--w:100%"><span>Before</span></div><div class="bar after" style="--w:40%"><span>After</span></div></div>
+      <strong class="impact-val" data-count="60" data-prefix="−" data-suffix="%">−60%</strong>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label"><h3>Manual test data effort</h3><p>RPE Test Data Gen replaced Excel templates</p></div>
+      <div class="bars"><div class="bar before" style="--w:100%"><span>Before</span></div><div class="bar after" style="--w:30%"><span>After</span></div></div>
+      <strong class="impact-val" data-count="70" data-prefix="−" data-suffix="%">−70%</strong>
+    </div>
+    <div class="impact-row up">
+      <div class="impact-label"><h3>Automation coverage</h3><p>ZTE across UI, API, Kafka and DB layers</p></div>
+      <div class="bars"><div class="bar before" style="--w:74%"><span>Before</span></div><div class="bar after" style="--w:100%"><span>After</span></div></div>
+      <strong class="impact-val" data-count="35" data-prefix="+" data-suffix="%">+35%</strong>
+    </div>
+  </div>
 </section>
 
+<!-- NOW -->
+<section id="now" class="wrap section" aria-labelledby="h-now">
+  <div class="sec-head reveal">
+    <span class="tag">Now</span>
+    <h2 id="h-now">What I'm working on at Cashfree</h2>
+    <p>Testing the products that merchants use to get paid, and building the systems that keep them reliable.</p>
+  </div>
+  <div class="bento">
+    <article class="card glass spot reveal b-pay">
+      <h3>Payments, end to end</h3>
+      <p>From the moment a merchant signs up to the moment their customer pays.</p>
+      <ul class="pills">
+        <li>Merchant onboarding</li><li>Gateway checkout</li><li>PG UPI</li><li>Subscriptions</li><li>Offers</li><li>SME</li><li>Partners</li><li>Payment services</li>
+      </ul>
+      <svg class="flow" viewBox="0 0 320 60" aria-hidden="true">
+        <defs><linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="10" y1="0" x2="310" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+        <path class="flow-path" d="M10 30 H310" stroke="url(#fg)"/>
+        <g class="flow-nodes"><circle cx="20" cy="30" r="7"/><circle cx="115" cy="30" r="7"/><circle cx="210" cy="30" r="7"/><circle cx="300" cy="30" r="7"/></g>
+        <circle class="flow-dot" cx="20" cy="30" r="4"/>
+      </svg>
+    </article>
+    <article class="card glass spot reveal b-agent">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M5.6 18.4l2.2-2.2M16.2 7.8l2.2-2.2"/><circle cx="12" cy="12" r="3"/></svg></div>
+      <h3>A knowledge agent</h3>
+      <p>I'm building an agent that holds product knowledge and learns from the production issues we fix every day, so the next investigation starts with what the team already knows.</p>
+      <svg class="graph" viewBox="0 0 200 110" aria-hidden="true">
+        <g class="edges"><path d="M100 55 L30 20M100 55 L40 92M100 55 L170 18M100 55 L175 88M100 55 L100 10M30 20 L100 10M170 18 L175 88"/></g>
+        <g class="nodes"><circle cx="30" cy="20" r="5"/><circle cx="40" cy="92" r="5"/><circle cx="170" cy="18" r="5"/><circle cx="175" cy="88" r="5"/><circle cx="100" cy="10" r="4"/></g>
+        <circle class="core" cx="100" cy="55" r="11"/>
+      </svg>
+    </article>
+    <article class="card glass spot reveal b-gap">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6"/></svg></div>
+      <h3>Gap analysis with agents</h3>
+      <p>Finding what our tests and checks miss, before production does.</p>
+    </article>
+    <article class="card glass spot reveal b-ops">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9a3 3 0 1 0 0 6c3.5 0 7.5-6 11-6a3 3 0 1 1 0 6c-3.5 0-7.5-6-11-6z"/></svg></div>
+      <h3>DevOps</h3>
+      <p>Pipelines and environments the team ships through.</p>
+    </article>
+    <article class="card glass spot reveal b-inc">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 20h19L12 3z"/><path d="M12 10v4.5M12 17.2v.1"/></svg></div>
+      <h3>Incidents</h3>
+      <p>Tracking production issues and working to reduce them.</p>
+    </article>
+  </div>
+</section>
+
+<!-- CAREER -->
 <section id="career" class="wrap section" aria-labelledby="h-career">
-  <h2 id="h-career">Career, from first test to payments</h2>
-  <ol class="pipeline">
-    <li class="stage" data-state="passed">
-      <h3><button type="button" aria-expanded="true" aria-controls="d-indium">Indium Software</button></h3>
-      <p class="when">Oct 2020 to Jan 2023</p>
-      <div id="d-indium" class="details">
-        <p class="role">Test Associate, then Automation Engineer</p>
-        <ul>
-          <li>Ran 500+ functional test cases with Selenium in weekly VM and CI/CD cycles, tracking defects in Azure Boards.</li>
-          <li>Extended an internal Selenium and TestNG framework with reusable image and PDF validation. Framework reusability went up 30%.</li>
-          <li>Added Allure reporting and delivered 3 proof-of-concept projects across lending, SME banking and church management.</li>
-          <li>Won the ACE TESTER title and a SPOT AWARD for POC delivery.</li>
-        </ul>
+  <div class="sec-head reveal">
+    <span class="tag">Career</span>
+    <h2 id="h-career">Five years, four teams, one direction</h2>
+    <p>From writing my first test cases to building quality systems for payments.</p>
+  </div>
+  <ol class="timeline" id="timeline">
+    <li class="tl-item reveal" data-state="current">
+      <div class="tl-dot" aria-hidden="true"></div>
+      <div class="tl-card glass spot">
+        <div class="tl-head">
+          <h3>Cashfree Payments</h3>
+          <span class="when live">Jul 2026 to now</span>
+        </div>
+        <p class="role-name">SDET 2</p>
+        <div class="tl-body">
+          <ul>
+            <li>Testing payment products end to end, from merchant onboarding to checkout, UPI and subscriptions.</li>
+            <li>Building agent-based gap analysis, incident tracking and a knowledge agent that learns from production fixes.</li>
+          </ul>
+        </div>
       </div>
     </li>
-    <li class="stage" data-state="passed">
-      <h3><button type="button" aria-expanded="true" aria-controls="d-qburst">QBurst</button></h3>
-      <p class="when">Feb 2023 to May 2025</p>
-      <div id="d-qburst" class="details">
-        <p class="role">Engineer, QA, then Senior Engineer, QA</p>
-        <ul>
-          <li>Built web automation with Selenium, Page Object Model and TestNG, plus end-to-end REST Assured API suites. Execution efficiency went up 40%.</li>
-          <li>Wired regression suites into Jenkins for nightly runs.</li>
-          <li>Tested mobile with Appium on LambdaTest and BrowserStack across 10+ Android emulators and real devices.</li>
-          <li>Wrote 200+ SQL queries for database validation. First place in the QA Quiz.</li>
-        </ul>
+    <li class="tl-item reveal">
+      <div class="tl-dot" aria-hidden="true"></div>
+      <div class="tl-card glass spot">
+        <div class="tl-head">
+          <h3>Zafin</h3>
+          <span class="when">Jun 2025 to Jul 2026</span>
+        </div>
+        <p class="role-name">QA Automation Engineer II</p>
+        <div class="tl-body">
+          <ul>
+            <li>Drove QA delivery for an enterprise pricing and billing platform across multiple banking clients.</li>
+            <li>Designed ZTE, File Compare, Next-Gen Docker and RPE Test Data Gen.</li>
+            <li>Ran performance tests with JMeter and K6 and built Grafana dashboards across 4+ projects.</li>
+            <li>Used GenAI templates and custom GPT workflows to cut regression execution time by 25%.</li>
+            <li>Validated Argo Workflows, Kubernetes rollouts and CI/CD quality gates on Azure across 3+ environments.</li>
+          </ul>
+        </div>
       </div>
     </li>
-    <li class="stage" data-state="passed">
-      <h3><button type="button" aria-expanded="true" aria-controls="d-zafin">Zafin</button></h3>
-      <p class="when">Jun 2025 to Jul 2026</p>
-      <div id="d-zafin" class="details">
-        <p class="role">QA Automation Engineer II</p>
-        <ul>
-          <li>Led QA delivery for an enterprise pricing and billing platform across multiple banking clients.</li>
-          <li>Designed ZTE, File Compare, Next-Gen Docker and RPE Test Data Gen (see Tools).</li>
-          <li>Ran performance tests with JMeter and K6, with Grafana dashboards, across 4+ projects.</li>
-          <li>Used GenAI templates and custom GPT workflows to cut regression execution time by 25%.</li>
-          <li>Validated Argo Workflows, Kubernetes rollouts and CI/CD quality gates on Azure.</li>
-        </ul>
+    <li class="tl-item reveal">
+      <div class="tl-dot" aria-hidden="true"></div>
+      <div class="tl-card glass spot">
+        <div class="tl-head">
+          <h3>QBurst</h3>
+          <span class="when">Feb 2023 to May 2025</span>
+        </div>
+        <p class="role-name">Engineer, QA, then Senior Engineer, QA</p>
+        <div class="tl-body">
+          <ul>
+            <li>Built web automation with Selenium, Page Object Model and TestNG, plus end-to-end REST Assured API suites. Execution efficiency went up 40%.</li>
+            <li>Wired regression suites into Jenkins for nightly runs.</li>
+            <li>Tested mobile with Appium on LambdaTest and BrowserStack across 10+ Android emulators and real devices.</li>
+            <li>Wrote 200+ SQL queries for database validation. Won first place in the QA Quiz.</li>
+          </ul>
+        </div>
       </div>
     </li>
-    <li class="stage" data-state="current">
-      <h3><button type="button" aria-expanded="true" aria-controls="d-cashfree">Cashfree Payments</button></h3>
-      <p class="when">Jul 2026 to now</p>
-      <div id="d-cashfree" class="details">
-        <p class="role">SDET 2</p>
-        <ul>
-          <li>Testing payment products end to end, from merchant onboarding to checkout, UPI and subscriptions.</li>
-          <li>Building agent-based gap analysis and a knowledge agent that learns from production fixes.</li>
-        </ul>
+    <li class="tl-item reveal">
+      <div class="tl-dot" aria-hidden="true"></div>
+      <div class="tl-card glass spot">
+        <div class="tl-head">
+          <h3>Indium Software</h3>
+          <span class="when">Oct 2020 to Jan 2023</span>
+        </div>
+        <p class="role-name">Test Associate, then Automation Engineer</p>
+        <div class="tl-body">
+          <ul>
+            <li>Ran 500+ functional test cases with Selenium in weekly VM and CI/CD cycles, tracking defects in Azure Boards.</li>
+            <li>Extended an internal Selenium and TestNG framework with reusable image and PDF validation. Framework reusability went up 30%.</li>
+            <li>Added Allure reporting and delivered 3 proof-of-concept projects across lending, SME banking and church management.</li>
+            <li>Earned the ACE TESTER title and a SPOT AWARD for POC delivery.</li>
+          </ul>
+        </div>
       </div>
     </li>
   </ol>
 </section>
 
+<!-- TOOLS -->
 <section id="tools" class="wrap section" aria-labelledby="h-tools">
-  <h2 id="h-tools">Tools I built</h2>
-  <p class="section-lede">Four tools I designed at Zafin. Teams beyond mine use them in daily work.</p>
+  <div class="sec-head reveal">
+    <span class="tag">Tools I built</span>
+    <h2 id="h-tools">Built once, used by many teams</h2>
+    <p>Four tools I designed at Zafin that teams beyond mine use in their daily work.</p>
+  </div>
   <div class="tools">
-    <article class="tool t-compare">
-      <svg viewBox="0 0 160 70" role="img" aria-label="Two files compared side by side">
-        <rect x="4" y="4" width="70" height="62" rx="4" fill="none" stroke="currentColor" opacity=".35"/>
-        <rect x="86" y="4" width="70" height="62" rx="4" fill="none" stroke="currentColor" opacity=".35"/>
-        <rect x="12" y="14" width="54" height="6" rx="2" fill="currentColor" opacity=".25"/>
-        <rect x="12" y="28" width="54" height="6" rx="2" fill="#C2413B" opacity=".55"/>
-        <rect x="12" y="42" width="38" height="6" rx="2" fill="currentColor" opacity=".25"/>
-        <rect x="94" y="14" width="54" height="6" rx="2" fill="currentColor" opacity=".25"/>
-        <rect x="94" y="28" width="54" height="6" rx="2" fill="#1E8E5A" opacity=".6"/>
-        <rect x="94" y="42" width="38" height="6" rx="2" fill="currentColor" opacity=".25"/>
-      </svg>
-      <h3>File Compare</h3>
-      <p>A tool with a simple UI for Side A versus Side B file diffs, on structured and unstructured data. Adopted by 5+ project teams for daily verification.</p>
-    </article>
-    <article class="tool t-zte">
-      <svg viewBox="0 0 160 70" role="img" aria-label="One framework covering four test layers">
-        <rect x="4" y="4" width="152" height="62" rx="6" fill="none" stroke="currentColor" opacity=".35"/>
-        <g font-size="9" font-family="monospace" fill="currentColor">
-          <rect x="14" y="12" width="64" height="20" rx="3" opacity=".12"/><text x="22" y="26">UI</text>
-          <rect x="82" y="12" width="64" height="20" rx="3" opacity=".12"/><text x="90" y="26">API</text>
-          <rect x="14" y="38" width="64" height="20" rx="3" opacity=".12"/><text x="22" y="52">Kafka</text>
-          <rect x="82" y="38" width="64" height="20" rx="3" opacity=".12"/><text x="90" y="52">DB</text>
-        </g>
-      </svg>
+    <article class="tool card glass spot tilt reveal t-zte">
+      <div class="tool-art art-layers" aria-hidden="true">
+        <span>UI</span><span>API</span><span>Kafka</span><span>DB</span>
+      </div>
       <h3>ZTE</h3>
-      <p>A centralized Cucumber BDD framework in Java covering UI, API, Kafka and DB layers, with File, Real-time and Streaming inputs. It raised coverage by 35% and reuse by 50% across QA teams.</p>
+      <p>A centralized Cucumber BDD framework in Java with JUnit, REST Assured, Maven and SQL. It covers UI, API, Kafka and DB layers with File, Real-time API and Streaming inputs across PDF, XML, JSON and CSV.</p>
+      <ul class="metrics"><li><b>+35%</b> coverage</li><li><b>+50%</b> reuse across QA teams</li></ul>
     </article>
-    <article class="tool t-docker">
-      <svg viewBox="0 0 160 70" role="img" aria-label="Setup time bar shortened by sixty percent">
-        <rect x="4" y="14" width="152" height="14" rx="3" fill="currentColor" opacity=".15"/>
-        <rect x="4" y="42" width="61" height="14" rx="3" fill="#1E8E5A" opacity=".7"/>
-        <text x="72" y="53" font-size="9" font-family="monospace" fill="currentColor">-60%</text>
-      </svg>
+    <article class="tool card glass spot tilt reveal t-compare">
+      <div class="tool-art art-diff" aria-hidden="true">
+        <div><i></i><i class="del"></i><i></i><i class="s"></i></div>
+        <div><i></i><i class="add"></i><i></i><i class="s"></i></div>
+      </div>
+      <h3>File Compare</h3>
+      <p>A tool with a simple UI for Side A versus Side B file diffs, on structured and unstructured data.</p>
+      <ul class="metrics"><li><b>5+</b> project teams use it daily</li></ul>
+    </article>
+    <article class="tool card glass spot tilt reveal t-docker">
+      <div class="tool-art art-speed" aria-hidden="true">
+        <div class="track"><span class="old"></span></div>
+        <div class="track"><span class="new"></span></div>
+      </div>
       <h3>Next-Gen Docker</h3>
-      <p>A customized Docker environment with UI-based config import, local package extraction (replacing Artifactory) and scheduled version upgrades. It cut setup time by 60% and standardized onboarding for the Retail and Pricing Engine (RPE) and project teams.</p>
+      <p>A customized Docker environment with UI-based config import, local package extraction (replacing Artifactory) and scheduled version upgrades.</p>
+      <ul class="metrics"><li><b>−60%</b> setup time</li></ul>
     </article>
-    <article class="tool t-data">
-      <svg viewBox="0 0 160 70" role="img" aria-label="A form generating test records">
-        <rect x="4" y="8" width="44" height="54" rx="4" fill="none" stroke="currentColor" opacity=".35"/>
-        <rect x="12" y="18" width="28" height="5" rx="2" fill="currentColor" opacity=".25"/>
-        <rect x="12" y="30" width="28" height="5" rx="2" fill="currentColor" opacity=".25"/>
-        <rect x="12" y="42" width="18" height="8" rx="2" fill="#1E8E5A" opacity=".7"/>
-        <path d="M54 35h28" stroke="currentColor" opacity=".5"/><path d="M78 31l5 4-5 4" fill="none" stroke="currentColor" opacity=".5"/>
-        <g fill="currentColor" opacity=".25"><rect x="92" y="12" width="64" height="8" rx="2"/><rect x="92" y="26" width="64" height="8" rx="2"/><rect x="92" y="40" width="64" height="8" rx="2"/><rect x="92" y="54" width="40" height="8" rx="2"/></g>
-      </svg>
+    <article class="tool card glass spot tilt reveal t-data">
+      <div class="tool-art art-stream" aria-hidden="true">
+        <span class="src"></span><span class="pipe"><i></i><i></i><i></i></span><span class="out"><i></i><i></i><i></i></span>
+      </div>
       <h3>RPE Test Data Gen</h3>
-      <p>A user-friendly end-to-end and Kafka test data generator that replaced Excel templates. Manual effort fell by 70% and data preparation became error-free.</p>
+      <p>A user-friendly end-to-end and Kafka test data generator that replaced Excel templates, for faster and error-free data preparation.</p>
+      <ul class="metrics"><li><b>−70%</b> manual effort</li></ul>
     </article>
   </div>
 
-  <div class="projects" id="projects">
-    <h3>Open-source projects</h3>
-    <p>Projects from my GitHub organization will appear here. Until then, browse them at <a href="https://github.com/abinash-ramachandran" rel="noopener">github.com/abinash-ramachandran</a>.</p>
+  <a class="projects glass spot reveal" id="projects" href="https://github.com/abinash-ramachandran" rel="noopener">
+    <span class="gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.1-1.3-.3-2.5-1-3.5.3-1.2.3-2.4 0-3.5 0 0-1 0-3 1.5a12 12 0 0 0-8 0C6 2 5 2 5 2c-.3 1.2-.3 2.4 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.4.5-.7 1-.9 1.7-.2.6-.2 1.2-.1 1.8v4"/><path d="M9 18c-4.5 2-5-2-7-2"/></svg></span>
+    <span class="pj-text"><strong>Open-source projects</strong><span>Projects and live deployments from my GitHub organization. Browse the repos at github.com/abinash-ramachandran.</span></span>
+    <span class="pj-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+  </a>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="wrap section" aria-labelledby="h-skills">
+  <div class="sec-head reveal">
+    <span class="tag">Skills</span>
+    <h2 id="h-skills">The toolkit, grouped by job</h2>
+  </div>
+  <div class="skills glass reveal">
+    <div class="tabs" role="tablist" aria-label="Skill groups">
+      <button role="tab" id="tab-auto" aria-controls="p-auto" aria-selected="true">Automation</button>
+      <button role="tab" id="tab-api" aria-controls="p-api" aria-selected="false">API and performance</button>
+      <button role="tab" id="tab-ops" aria-controls="p-ops" aria-selected="false">CI/CD and DevOps</button>
+      <button role="tab" id="tab-data" aria-controls="p-data" aria-selected="false">Data and messaging</button>
+      <button role="tab" id="tab-ai" aria-controls="p-ai" aria-selected="false">AI tooling</button>
+      <button role="tab" id="tab-dom" aria-controls="p-dom" aria-selected="false">Domains</button>
+    </div>
+    <div class="panels">
+      <div role="tabpanel" id="p-auto" aria-labelledby="tab-auto"><h3 class="panel-title">Automation</h3><ul class="pills big"><li>Java</li><li>Selenium WebDriver</li><li>Appium</li><li>Cucumber BDD</li><li>TestNG</li><li>JUnit</li><li>Page Object Model</li></ul></div>
+      <div role="tabpanel" id="p-api" aria-labelledby="tab-api"><h3 class="panel-title">API and performance</h3><ul class="pills big"><li>REST Assured</li><li>Postman</li><li>SoapUI</li><li>Apache JMeter</li><li>K6</li><li>Grafana</li></ul></div>
+      <div role="tabpanel" id="p-ops" aria-labelledby="tab-ops"><h3 class="panel-title">CI/CD and DevOps</h3><ul class="pills big"><li>Jenkins</li><li>GitHub Actions</li><li>Azure DevOps</li><li>Maven</li><li>Git</li><li>Docker</li><li>Kubernetes</li><li>Argo CD</li><li>Argo Workflows</li><li>Microsoft Azure</li></ul></div>
+      <div role="tabpanel" id="p-data" aria-labelledby="tab-data"><h3 class="panel-title">Data and messaging</h3><ul class="pills big"><li>SQL</li><li>Apache Kafka</li><li>MySQL</li><li>PostgreSQL</li></ul></div>
+      <div role="tabpanel" id="p-ai" aria-labelledby="tab-ai"><h3 class="panel-title">AI tooling</h3><ul class="pills big"><li>Claude</li><li>Gemini</li><li>Codex</li><li>Cursor</li><li>ChatGPT</li><li>Custom GPT workflows</li><li>Agent-based gap analysis</li></ul></div>
+      <div role="tabpanel" id="p-dom" aria-labelledby="tab-dom"><h3 class="panel-title">Domains</h3><ul class="pills big"><li>Payments</li><li>Banking and financial services</li><li>Pricing and billing</li><li>Salesforce</li></ul></div>
+    </div>
   </div>
 </section>
 
-<section id="skills" class="wrap section" aria-labelledby="h-skills">
-  <h2 id="h-skills">Skills, grouped by what I use them for</h2>
-  <dl class="skills">
-    <div><dt>Automation</dt><dd>Java, Selenium WebDriver, Appium, Cucumber BDD, TestNG, JUnit, Page Object Model</dd></div>
-    <div><dt>API and performance</dt><dd>REST Assured, Postman, SoapUI, Apache JMeter, K6, Grafana</dd></div>
-    <div><dt>CI/CD and DevOps</dt><dd>Jenkins, GitHub Actions, Azure DevOps, Maven, Git, Docker, Kubernetes, Argo CD, Argo Workflows, Microsoft Azure</dd></div>
-    <div><dt>Data and messaging</dt><dd>SQL, Apache Kafka, MySQL, PostgreSQL</dd></div>
-    <div><dt>AI tooling</dt><dd>Claude, Gemini, Codex, Cursor, ChatGPT, custom GPT workflows, agent-based gap analysis</dd></div>
-    <div><dt>Domains</dt><dd>Payments, banking and financial services, pricing and billing, Salesforce</dd></div>
-  </dl>
-</section>
-
+<!-- EDUCATION -->
 <section id="education" class="wrap section" aria-labelledby="h-edu">
-  <h2 id="h-edu">Education and certifications</h2>
+  <div class="sec-head reveal">
+    <span class="tag">Education</span>
+    <h2 id="h-edu">Education and certifications</h2>
+  </div>
   <div class="edu">
-    <div>
+    <article class="card glass spot reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg></div>
       <h3>Anna University</h3>
-      <p>MBA, Technology Management<br><span class="muted">Jan 2022 to Dec 2024</span></p>
-      <p>B.E., Computer Science and Engineering<br><span class="muted">2016 to 2020</span></p>
-    </div>
-    <div>
+      <p class="deg">MBA, Technology Management</p><p class="muted">Jan 2022 to Dec 2024</p>
+      <p class="deg">B.E., Computer Science and Engineering</p><p class="muted">2016 to 2020</p>
+    </article>
+    <article class="card glass spot reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg></div>
       <h3>Certifications</h3>
-      <ul>
-        <li>Appium: mobile testing (Android and iOS) from scratch, with frameworks</li>
+      <ul class="ticks">
+        <li>Appium: mobile testing (Android and iOS) with frameworks</li>
         <li>Mobile testing with Appium</li>
         <li>SQL (Basic)</li>
         <li>Agile Testing</li>
         <li>Problem Solving (Basic)</li>
       </ul>
-    </div>
-    <div>
-      <h3>Languages</h3>
-      <p>English, professional working<br>Tamil, native or bilingual</p>
-    </div>
+    </article>
+    <article class="card glass spot reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 6h3v2a3 3 0 0 1-3 3M7 6H4v2a3 3 0 0 0 3 3"/></svg></div>
+      <h3>Awards and languages</h3>
+      <ul class="ticks">
+        <li>ACE TESTER title, Indium Software</li>
+        <li>SPOT AWARD for POC delivery</li>
+        <li>First place, QA Quiz at QBurst</li>
+        <li>English (professional) and Tamil (native)</li>
+      </ul>
+    </article>
   </div>
 </section>
 
-<section id="contact" class="wrap section contact" aria-labelledby="h-contact">
-  <h2 id="h-contact">Let's talk about quality</h2>
-  <p class="big">I'm open to conversations about SDET and test automation work. Email is the quickest way to reach me.</p>
-  <div class="actions">
-    <a class="btn primary" href="mailto:abinashram18@gmail.com">abinashram18@gmail.com</a>
-    <button id="copy-email" class="btn" type="button" data-email="abinashram18@gmail.com">Copy email</button>
-    <a class="btn" href="https://www.linkedin.com/in/abinash001" rel="noopener">LinkedIn</a>
-    <a class="btn" href="assets/Abinash_Ramachandran_Resume.pdf" download>Download resume</a>
+<!-- CONTACT -->
+<section id="contact" class="wrap section" aria-labelledby="h-contact">
+  <div class="cta reveal">
+    <div class="cta-inner">
+      <h2 id="h-contact">Let's build quality into what you ship</h2>
+      <p>I'm open to conversations about SDET, test automation and quality engineering roles. Email is the quickest way to reach me.</p>
+      <div class="actions center">
+        <a class="btn btn-grad" href="mailto:abinashram18@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>abinashram18@gmail.com</a>
+        <button id="copy-email" class="btn btn-glass" type="button" data-email="abinashram18@gmail.com">Copy email</button>
+      </div>
+      <div class="actions center small">
+        <a class="link" href="https://www.linkedin.com/in/abinash001" rel="noopener">LinkedIn</a>
+        <a class="link" href="https://github.com/abinash-ramachandran" rel="noopener">GitHub</a>
+        <a class="link" href="assets/Abinash_Ramachandran_Resume.pdf" download>Resume (PDF)</a>
+      </div>
+    </div>
   </div>
 </section>
 </main>
 
-<footer class="wrap foot"><p>&copy; 2026 Abinash Ramachandran. Based in India.</p></footer>
+<footer class="wrap foot">
+  <p>&copy; <span id="year">2026</span> Abinash Ramachandran. Based in India.</p>
+  <a href="#hero" class="to-top">Back to top</a>
+</footer>
+
 <script src="script.js"></script>
 </body>
 </html>
